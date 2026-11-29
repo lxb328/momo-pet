@@ -1,0 +1,14 @@
+{
+  "version": "3.0",
+  "date": "2026-11-29",
+  "exe_min": "2.8",
+  "size": 253171,
+  "sha256": "075a346ee83de3143b7cd0da6c8a45bc83a4d668bc2127bc2e0990b18b71523b",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/lxb328/momo-pet@v3.0/packages/momo_v3.0_update.zip",
+    "https://raw.githubusercontent.com/lxb328/momo-pet/v3.0/packages/momo_v3.0_update.zip",
+    "https://github.com/lxb328/momo-pet/raw/v3.0/packages/momo_v3.0_update.zip"
+  ],
+  "notes": "第一次支持自动更新：以后有新版本，她会自己在头顶问一句「更新 / 以后」，点了就装好并自动重启。另含定时关机组件，以及右键菜单不再被头顶按钮遮挡。",
+  "built": "2026-11-29T21:37:45"
+}
